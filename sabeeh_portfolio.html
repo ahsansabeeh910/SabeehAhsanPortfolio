@@ -6,6 +6,7 @@
 <title>Sabeeh Ahsan — AI, Machine Learning &amp; Full-Stack Developer Portfolio</title>
 <meta name="description" content="Portfolio of Sabeeh Ahsan, Computer Science undergrad at JIIT Noida specializing in Machine Learning, Data Science, Full-Stack MERN development, and AWS Cloud solutions.">
 <meta name="author" content="Sabeeh Ahsan">
+<meta name="application-name" content="Sabeeh Ahsan Portfolio">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0a0a0a">
 <link rel="canonical" href="https://sabeeh-ahsan-portfolio.vercel.app/">
@@ -25,23 +26,38 @@
 <meta name="twitter:description" content="CS undergrad at JIIT Noida building AI-driven applications, scalable backend systems, and full-stack solutions.">
 <meta name="twitter:image" content="https://sabeeh-ahsan-portfolio.vercel.app/logo.webp">
 
-<link rel="icon" type="image/webp" href="logo.webp">
-<link rel="apple-touch-icon" href="logo.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 
-<!-- Structured Data: ProfilePage, Person, BreadcrumbList & FAQPage -->
+<!-- Structured Data: WebSite, ProfilePage, Person, BreadcrumbList & FAQPage -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://sabeeh-ahsan-portfolio.vercel.app/#website",
+      "url": "https://sabeeh-ahsan-portfolio.vercel.app/",
+      "name": "Sabeeh Ahsan Portfolio",
+      "alternateName": ["Sabeeh Ahsan", "Sabeeh Ahsan's Portfolio"],
+      "publisher": {
+        "@id": "https://sabeeh-ahsan-portfolio.vercel.app/#person"
+      }
+    },
     {
       "@type": "ProfilePage",
       "@id": "https://sabeeh-ahsan-portfolio.vercel.app/#profilepage",
       "url": "https://sabeeh-ahsan-portfolio.vercel.app/",
       "name": "Sabeeh Ahsan — AI, Machine Learning & Full-Stack Developer Portfolio",
       "description": "Portfolio of Sabeeh Ahsan, CS undergrad at JIIT Sector 62 Noida building AI-driven applications, scalable backend systems, and full-stack solutions.",
+      "isPartOf": {
+        "@id": "https://sabeeh-ahsan-portfolio.vercel.app/#website"
+      },
       "mainEntity": {
         "@id": "https://sabeeh-ahsan-portfolio.vercel.app/#person"
       }
